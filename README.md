@@ -202,3 +202,37 @@ server {
     }
 }
 ```
+
+<table> <tr> <td valign="top">
+
+🔗 Blog Profesional Flight PHP – Sistema Completo
+
+🔗 Laravel 12 Portafolio + Blog – Sistema Completo
+
+🔗 ¿Qué es CodeIgniter y cómo instalarlo?
+
+🔗 Integrar TinyMCE en Laravel
+
+🔗 Errores comunes al programar en Laravel
+
+🔗 7 consejos para dominar Laravel
+
+🔗 Optimizar Laravel rendimiento
+
+</td> <td valign="top">
+
+🔗 FlightPHP vs Laravel – Comparativa
+
+🔗 Crear blog profesional con Flight PHP
+
+🔗 Seguridad en Laravel: vulnerabilidades
+
+🔗 Laravel Debugbar – Optimizar queries
+
+🔗 Problema N+1 en Laravel
+
+🔗 INNER JOIN en Laravel 11/12
+
+🔗 Error 500 en Laravel – Solución
+
+</td> </tr> </table>
