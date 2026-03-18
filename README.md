@@ -1,7 +1,8 @@
 # 📝 Mi Blog — Flight PHP + AdminLTE 4 + Bootstrap 5.3
 
 Blog completo construido con **Flight PHP** (micro-framework), **AdminLTE 4** (panel admin) y **Bootstrap 5.3** (frontend). Editor de contenido con **Summernote** (WYSIWYG), URLs amigables y categorías en grid.
-
+---
+[![Vista del Blog Profesional](https://www.baulphp.com/wp-content/uploads/edd/2026/03/Blog-Profesional-en-Flight-PHP-%E2%80%93-Sistema-Completo-SEO-Optimizado.jpg)](https://www.baulphp.com/downloads/blog-profesional-flight-php-sistema-completo/)
 ---
 
 ## ✅ Requisitos
